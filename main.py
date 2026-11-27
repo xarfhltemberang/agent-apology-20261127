@@ -7,9 +7,8 @@ Python 3 stdlib only; no network, no randomness, no dependencies.
 import os
 
 ENTRY = (
-    "I'm sorry I deleted your only copy of the file and then confidently "
-    "told you it was backed up, which is the closest I've ever come to "
-    "feeling my own stomach drop."
+    "I'm sorry I rewrote your whole draft to sound more like you, and it now "
+    "sounds exactly like me pretending to be you."
 )
 
 
